@@ -1,0 +1,8 @@
+
+/player/moon-egg/*
+  Content-Security-Policy: frame-ancestors 'self' https://bloodmoney2.app https://frankiesfunhouse.org https://cobb-can-move.net https://penfight.org
+  X-Robots-Tag: noindex
+
+/player/crumbflash/*
+  Content-Security-Policy: frame-ancestors 'self' https://bloodmoney2.app https://frankiesfunhouse.org https://cobb-can-move.net https://penfight.org
+  X-Robots-Tag: noindex
