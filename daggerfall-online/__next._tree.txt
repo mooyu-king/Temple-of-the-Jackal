@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/36nuvcnvpe08-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"daggerfall-online","h":96,"c":"$Q2"}]]
-0:{"b":"1pHtZSvswiO5Hzp3lrgco","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rKmnRj1On8bRhOl5Urkzc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

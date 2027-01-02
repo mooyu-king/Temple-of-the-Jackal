@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Drag a Zombie Home | THREE-SPARK SEAL</title>
+<link rel="stylesheet" href="play.css"></head>
+<body style="--gold:#95ffce">
+<main id="stage" aria-label="Drag a Zombie Home game">
+<div id="markers" aria-hidden="true"></div>
+<header>
+<div class="meters"><b id="funds"></b><span id="stat"></span></div>
+<div id="goal"></div>
+<button id="shop" title="Lodge (U)" aria-label="Lodge (U)"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v11H3V10Zm4 11V11h10v10M7 15h10"/></svg><span>Lodge</span></button>
+<button id="pause" aria-label="Pause (P)" title="Pause (P)"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
+</header>
+<div id="notice" role="status"></div>
+<div id="pad" aria-label="Drag to move"><i></i></div>
+<div id="moves"><button id="special">Dash</button><button id="act">Pulse</button></div>
+<div id="shade">
+<section id="panel" role="dialog" aria-labelledby="title">
+<small id="series">THREE-SPARK SEAL</small><h1 id="title">Drag a Zombie Home</h1>
+<p id="desc">Preparing the scene…</p>
+<div id="offers"></div>
+<button class="primary" id="start" disabled>Loading…</button>
+<button id="reset" hidden>New run</button>
+<p id="tip"></p>
+</section></div>
+</main>
+<script type="module">import('./game.js').catch(e=>{document.getElementById('desc').textContent='This 3D game needs WebGL 2. Enable graphics acceleration and reload to try again.';const b=document.getElementById('start');b.disabled=false;b.textContent='Reload';b.onclick=()=>location.reload();console.error(e)})</script></body></html>
