@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/22qsd-9wyl8b7.css","style"]
-:HL["/_next/static/chunks/1q2q70f3w9m7t.css","style"]
+:HL["/_next/static/css/c116ffc31f8bf0d1.css","style"]
+:HL["/_next/static/css/51b4e36c91f31030.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"drag-a-zombie-home","h":96,"c":"$Q2"}]]
-0:{"b":"rKmnRj1On8bRhOl5Urkzc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q66UGgSrkYxcnYHtZrCFO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
